@@ -1,0 +1,18 @@
+==============================================
+ Name: Abhishek Bhidasara | Roll No: 2601660061 | Date: Sun Nov 29 07:18:47 AM EST 2026
+==============================================
+
+--- CPU ---
+Model : AMD Ryzen 5 150 with Radeon Graphics
+Cores : 4
+
+--- Memory ---
+Total: 1.9Gi  Used: 904Mi
+
+--- Top 3 Processes by CPU ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+kali       46081  200  0.3   9728  6348 pts/0    R+   07:18   0:00 ps aux --sort=-%cpu
+root        1001  1.2  6.3 974840 126452 tty7    Ssl+ 05:53   1:01 /usr/lib/xorg/Xorg :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+kali        1539  0.3  2.0 316776 40008 ?        Sl   05:53   0:19 /usr/lib/x86_64-linux-gnu/xfce4/panel/wrapper-2.0 /usr/lib/x86_64-linux-gnu/xfce4/panel/plugins/libcpugraph.so 13 16777228 cpugraph CPU Graph Graphical representation of the CPU load
+
+Report generated successfully.
